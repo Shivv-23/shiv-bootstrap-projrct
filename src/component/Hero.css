@@ -1,0 +1,33 @@
+.hero{
+    padding: 100px 0;
+}
+
+.hero #hero-btn{
+    background-color: #9929fb;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all .3s ease-in-out;
+}
+
+.hero #hero-btn:hover{
+    transform: scale(1.1);
+    background-color: #650fa0;
+}
+
+.hero .hero-work{
+    margin-top: 7rem;
+}
+
+.hero .hero-work ul li{
+    width: 100%;
+    list-style: none;
+    background-color: #f6ebfe;
+}
+
+
+.hero .hero-profile{
+    margin-top: 8rem;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+

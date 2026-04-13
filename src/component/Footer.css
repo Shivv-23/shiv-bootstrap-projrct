@@ -1,0 +1,39 @@
+.footer{
+    padding: 100px 0;
+    background-color: #f0f1f3;
+}
+
+.footer .footer-left h2{
+    letter-spacing: 1.5px;
+}
+
+.footer .footer-left p{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.footer .footer-right .footer-card{
+    /* width: 100%; */
+    background-color: #fff;
+    border: 0;
+    transition: all .3s ease-in-out;
+}
+
+.footer .footer-right .footer-card:hover{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.footer .footer-right .footer-card .icon{
+    width: fit-content;
+    background-color: #f6ebff;
+    color: #9929fb;
+}
+
+.footer .footer-right .footer-card:hover .icon{
+    background-color: #9929fb;
+    color: #fff;
+}
+
+.footer .footer-right .footer-card p:last-child{
+    letter-spacing: 2px;
+}
